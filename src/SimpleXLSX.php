@@ -478,6 +478,8 @@ class SimpleXLSX
                                             $this->sharedstrings[] = (string)$val->t;
                                         } elseif (isset($val->r)) {
                                             $this->sharedstrings[] = self::parseRichText($val);
+                                        } else {
+                                            $this->sharedstrings[] = ''; // <si/>, keep the index of the next strings
                                         }
                                     }
                                 }
